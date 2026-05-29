@@ -1,0 +1,3 @@
+[console_scripts]
+infographic-studio = infographic_studio.cli:main
+studio = infographic_studio.cli:main

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#{{bg_start|default:#0f172a}}" />
+      <stop offset="100%" style="stop-color:#{{bg_end|default:#1e293b}}" />
+    </linearGradient>
+    <linearGradient id="f1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#{{c1_start|default:#38bdf8}}" />
+      <stop offset="100%" style="stop-color:#{{c1_end|default:#0284c7}}" />
+    </linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#{{c2_start|default:#a78bfa}}" />
+      <stop offset="100%" style="stop-color:#{{c2_end|default:#7c3aed}}" />
+    </linearGradient>
+    <linearGradient id="f3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#{{c3_start|default:#f472b6}}" />
+      <stop offset="100%" style="stop-color:#{{c3_end|default:#db2777}}" />
+    </linearGradient>
+    <linearGradient id="f4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#{{c4_start|default:#fb923c}}" />
+      <stop offset="100%" style="stop-color:#{{c4_end|default:#ea580c}}" />
+    </linearGradient>
+    <linearGradient id="f5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:#{{c5_start|default:#34d399}}" />
+      <stop offset="100%" style="stop-color:#{{c5_end|default:#059669}}" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" rx="20" />
+  <text x="400" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="32" font-weight="800" fill="#f8fafc">{{title}}</text>
+  <text x="400" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#94a3b8">{{subtitle}}</text>
+  <polygon points="100,140 700,140 620,260 180,260" fill="url(#f1)" opacity="0.9" />
+  <text x="400" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#fff">{{s1_label}}</text>
+  <text x="400" y="235" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#e0f2fe">{{s1_desc}}</text>
+  <polygon points="180,290 620,290 550,410 250,410" fill="url(#f2)" opacity="0.9" />
+  <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fff">{{s2_label}}</text>
+  <text x="400" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#ede9fe">{{s2_desc}}</text>
+  <polygon points="250,440 550,440 490,560 310,560" fill="url(#f3)" opacity="0.9" />
+  <text x="400" y="510" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fff">{{s3_label}}</text>
+  <text x="400" y="535" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#fce7f3">{{s3_desc}}</text>
+  <polygon points="310,590 490,590 440,710 360,710" fill="url(#f4)" opacity="0.9" />
+  <text x="400" y="660" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fff">{{s4_label}}</text>
+  <text x="400" y="685" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#fff7ed">{{s4_desc}}</text>
+  <polygon points="360,740 440,740 420,860 380,860" fill="url(#f5)" opacity="0.9" />
+  <text x="400" y="810" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fff">{{s5_label}}</text>
+  <text x="400" y="835" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#d1fae5">{{s5_desc}}</text>
+  <text x="400" y="960" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#64748b">{{footer}}</text>
+</svg>
